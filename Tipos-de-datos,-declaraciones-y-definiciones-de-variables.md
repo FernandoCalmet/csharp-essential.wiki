@@ -12,7 +12,7 @@ os tipos de datos que representan números enteros se expresan con un cierto nú
 
 La siguiente tabla contiene diferentes tipos de datos que representan los números enteros:
 
-![img01](.github/img/data_types/01.png)
+![img01](https://raw.githubusercontent.com/FernandoCalmet/csharp-essential/main/.github/img/data_types/01.png)
 
 La letra `u` delante del tipo significa que el tipo no puede contener números negativos, no está firmado.
 
@@ -20,11 +20,11 @@ Los tipos mencionados anteriormente son los tipos de números enteros. Pero en `
 
 También podemos presentarlos en una tabla:
 
-![img02](.github/img/data_types/02.png)
+![img02](https://raw.githubusercontent.com/FernandoCalmet/csharp-essential/main/.github/img/data_types/02.png)
 
 En `C#`, tenemos dos tipos de datos básicos más:
 
-![img03](.github/img/data_types/03.png)
+![img03](https://raw.githubusercontent.com/FernandoCalmet/csharp-essential/main/.github/img/data_types/03.png)
 
 Para usar el tipo de caracteres en nuestro código, debemos colocarlo entre comillas simples: 'a' o 'A' o '3' ...
 
@@ -40,7 +40,7 @@ Deberíamos crear nuestras variables con los siguientes ejemplos:
 
 - nombre del estudiante
 - sujeto
-- work_day ...
+- work_day...
 
 Los ejemplos incorrectos serían
 
@@ -52,7 +52,7 @@ Debemos mencionar que `C#` es un lenguaje que distingue entre mayúsculas y min�
 
 El lenguaje `C#` tiene su propio conjunto de palabras reservadas, las llamadas palabras clave. No podemos usarlos como nombre para nuestras variables. Para obtener la lista de palabras clave, puede visitar la lista de palabras clave .
 
-Pero si por alguna razón queremos nombrar nuestra variable con una palabra clave, para evitar choques, podemos usar el @signo delante del nombre:
+Pero si por alguna razón queremos nombrar nuestra variable con una palabra clave, para evitar choques, podemos usar el signo `@` delante del nombre:
 
 ```csharp
 int @int; //valid
@@ -62,7 +62,7 @@ decimal decimal; //not valid
 
 ### Palabras clave contextuales
 
-Las palabras clave contextuales son las que podemos usar para los nombres de las variables pero sin usar el signo @ al frente:
+Las palabras clave contextuales son las que podemos usar para los nombres de las variables pero sin usar el signo `@` al frente:
 
 ``add alias ascending async await by descending dynamic equals from get global group in`` 
 ``into join``
@@ -70,15 +70,15 @@ Las palabras clave contextuales son las que podemos usar para los nombres de las
 
 ### Tipos de valor y referencia
 
-En `C#`, tenemos variables divididas en dos categorías: tipo de valor y tipo de referencia . La diferencia es que las variables de tipo de valor almacenan sus valores dentro de sus propias ubicaciones de memoria, pero la ubicación de memoria para las variables de tipo de referencia contiene solo la dirección de la ubicación de memoria dinámica donde se almacena el valor.
+En `C#`, tenemos variables divididas en dos categorías: tipo de valor y tipo de referencia. La diferencia es que las variables de tipo de valor almacenan sus valores dentro de sus propias ubicaciones de memoria, pero la ubicación de memoria para las variables de tipo de referencia contiene solo la dirección de la ubicación de memoria dinámica donde se almacena el valor.
 
 Veamos cómo se comportan los tipos de valor en un ejemplo gráfico:
 
-![img04](.github/img/data_types/04.png)
+![img04](https://raw.githubusercontent.com/FernandoCalmet/csharp-essential/main/.github/img/data_types/04.png)
 
 Hagamos lo mismo para los tipos de referencia:
 
-![img05](.github/img/data_types/05.png)
+![img05](https://raw.githubusercontent.com/FernandoCalmet/csharp-essential/main/.github/img/data_types/05.png)
 
 ## Declaraciones y expresiones de variable en `C#`
 
@@ -119,7 +119,7 @@ class Program
 }
 ```
 
-Para agregar valor a la variable de tipo de referencia, necesitamos usar la  newpalabra clave en la parte de la expresión (la cadena es una excepción a esta regla):
+Para agregar valor a la variable de tipo de referencia, necesitamos usar la palabra clave `new` en la parte de la expresión (la cadena es una excepción a esta regla):
 
 ```csharp
 class Program
