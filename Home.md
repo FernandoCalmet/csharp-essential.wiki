@@ -28,6 +28,25 @@ git clone FernandoCalmet/csharp-essential
 
 ### 📁 CONCEPTOS BÁSICOS
 
+- [Configuración del entorno de desarrollo](https://github.com/FernandoCalmet/csharp-essential/wiki/Configuracion-del-entorno-de-desarrollo)
+- [Tipos de datos, declaraciones y definiciones de variables](https://github.com/FernandoCalmet/csharp-essential/wiki/Tipos-de-datos,-declaraciones-y-definiciones-de-variables)
+- [Operadores](https://github.com/FernandoCalmet/csharp-essential/wiki/Operadores)
+- [Conversión de tipo](https://github.com/FernandoCalmet/csharp-essential/wiki/Conversion-de-tipo)
+- [Estructuras lineales con entrada y salida](https://github.com/FernandoCalmet/csharp-essential/wiki/Estructuras-lineales-con-entrada-y-salida)
+- [Trabajar con cadenas](https://github.com/FernandoCalmet/csharp-essential/wiki/Trabajar-con-cadenas)
+- [Condiciones (If, If-Else, If-ElseIf, Switch-Case)](https://github.com/FernandoCalmet/csharp-essential/wiki/Condiciones-(If,-If-Else,-If-ElseIf,-Switch-Case))
+- [Bucles (While, Do-While, For)](https://github.com/FernandoCalmet/csharp-essential/wiki/Bucles-(While,-Do-While,-For))
+- [Manejo de excepciones](https://github.com/FernandoCalmet/csharp-essential/wiki/Manejo-de-excepciones)
+- [Modificadores de acceso](https://github.com/FernandoCalmet/csharp-essential/wiki/Modificadores-de-acceso)
+- [Métodos](https://github.com/FernandoCalmet/csharp-essential/wiki/Metodos)
+- [Palabras clave de referencia y salida](https://github.com/FernandoCalmet/csharp-essential/wiki/Palabras-clave-de-referencia-y-salida)
+- [Métodos recursivos y recursivos](https://github.com/FernandoCalmet/csharp-essential/wiki/Metodos-recursivos-y-recursivos)
+- [Matrices (matrices unidimensionales y multidimensionales)](https://github.com/FernandoCalmet/csharp-essential/wiki/Matrices-(matrices-unidimensionales-y-multidimensionales))
+- [Trabajar con archivos, StreamWriter y StreamReader](https://github.com/FernandoCalmet/csharp-essential/wiki/Trabajar-con-archivos,-StreamWriter-y-StreamReader)
+- [Trabajar con archivos, archivos y directorios](https://github.com/FernandoCalmet/csharp-essential/wiki/Trabajar-con-archivos,-archivos-y-directorios)
+
+> 📌 [Ir a la "rama" de esta lección de Conceptos Básicos.]()
+
 ### 📁 CONCEPTOS INTERMEDIOS
 
 ### 📁 PATRONES DE DISEÑO
