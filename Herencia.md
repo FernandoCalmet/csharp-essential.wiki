@@ -14,7 +14,7 @@ class DerivedSubClass: DerivedClass
 }
 ```
 
-Lo que esto significa es que `DerivedSubClass` hereda de `DerivedClass` y de `BaseClass` tambión, porque `DerivedClass` hereda de `BaseClass`. De esa manera, podemos compartir las características de la clase entre varias clases, aunque una clase solo puede heredar de una clase base .
+Lo que esto significa es que `DerivedSubClass` hereda de `DerivedClass` y de `BaseClass` también, porque `DerivedClass` hereda de `BaseClass`. De esa manera, podemos compartir las características de la clase entre varias clases, aunque una clase solo puede heredar de una clase base .
 
 Entonces, creemos una estructura de herencia básica:
 
