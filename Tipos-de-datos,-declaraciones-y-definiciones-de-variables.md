@@ -64,9 +64,9 @@ decimal decimal; //not valid
 
 Las palabras clave contextuales son las que podemos usar para los nombres de las variables pero sin usar el signo `@` al frente:
 
-``add alias ascending async await by descending dynamic equals from get global group in`` 
-``into join``
-``let nameof on orderby partial remove select set unmanaged value var when where yield``
+`add` `alias` `ascending` `async` `await` `by` `descending` `dynamic` `equals` `from` `get` `global` `group in` 
+`into join`
+`let` `nameof` `on` `orderby` `partial` `remove` `select` `set` `unmanaged` `value` `var` `when` `where` `yield`
 
 ### Tipos de valor y referencia
 
