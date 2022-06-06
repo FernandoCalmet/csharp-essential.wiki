@@ -128,7 +128,7 @@ Por tanto, vamos a crear una API para permitir la construcción de nuestro objet
 ```csharp
 public class EmployeeBuilderDirector : EmployeeSalaryBuilder<EmployeeBuilderDirector>
 {
-     public static EmployeeBuilderDirector NewEmployee => new EmployeeBuilderDirector()
+     public static EmployeeBuilderDirector NewEmployee => new EmployeeBuilderDirector();
 }
 ```
 
@@ -141,7 +141,7 @@ class Program
     {
         var emp = EmployeeBuilderDirector
             .NewEmployee
-            .SetName("Maks")
+            .SetName("Fernando")
             .AtPosition("Software Developer")
             .WithSalary(3500)
             .Build();
