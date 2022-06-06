@@ -70,6 +70,8 @@ git clone https://github.com/FernandoCalmet/csharp-essential
 - [Ordenamiento y Filtrado con LINQ](https://github.com/FernandoCalmet/csharp-essential/wiki/Ordenamiento-y-Filtrado-con-LINQ)
 - [LINQ a XML](https://github.com/FernandoCalmet/csharp-essential/wiki/LINQ-a-XML)
 
+> 📌 [Ir a la "rama" de esta lección de LINQ]()
+
 ### 📁 PATRONES DE DISEÑO
 
 - [Patrón de Diseño Builder and Fluent Builder](https://github.com/FernandoCalmet/csharp-essential/wiki/Design-Pattern-Builder-y-Fluent-Builder)
