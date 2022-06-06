@@ -39,7 +39,7 @@ public class CarBuilderFacade
 
 Instanciamos el objeto `Car` que queremos construir y lo exponemos a través del método Build.
 
-Lo que necesitamos ahora es crear constructores de hormigón. Entonces, comencemos con lo que `CarInfoBuilder` debe heredar de la clase de fachada:
+Lo que necesitamos ahora es crear constructores concretos. Entonces, comencemos con lo que `CarInfoBuilder` debe heredar de la clase de fachada:
 
 ```csharp
 public class CarInfoBuilder: CarBuilderFacade
