@@ -86,7 +86,7 @@ public class ProductCommand : ICommand
         }
         else
         {
-            DecreasePrice(_amount);
+            _product.DecreasePrice(_amount);
         }
     }
 }
@@ -272,7 +272,7 @@ public bool DecreasePrice(int amount)
 } 
 ```
 
-Ahora, tambión podemos modificar la clase `ProductCommand`:
+Ahora, también podemos modificar la clase `ProductCommand`:
 
 ```csharp
 public class ProductCommand : ICommand
