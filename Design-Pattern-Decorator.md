@@ -42,7 +42,7 @@ public class RegularOrder : OrderBase
 ```
 
 ```csharp
-public class Preorder : OrderBase
+public class PreOrder : OrderBase
 {
     public override double CalculateTotalOrderPrice()
     {
