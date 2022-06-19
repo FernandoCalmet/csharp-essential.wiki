@@ -7,15 +7,20 @@
 
 ## 📔 TABLA DE CONTENIDO
 
-* [Acerca del proyecto](#acerca-del-proyecto)
-* [Lecciones](#lecciones)
-* [Conceptos Básicos](#conceptos-básicos)
-* [Conceptos Intermedios](#conceptos-intermedios)
-* [Patrones de Diseño](#patrones-de-diseño)
+* [Acerca del proyecto](#🔥-acerca-del-proyecto)
+* [Lecciones](#✔️-lecciones)
+* [Conceptos Básicos](#📁-conceptos-básicos)
+* [Conceptos Intermedios](#📁-conceptos-intermedios)
+* [Linq](#📁-linq)
+* [Principios SOLID](#📁-principios-solid)
+* [Patrones de Diseño](#📁-patrones-de-diseño)
+* [Licencia](#📄-licencia)
 
 ## 🔥 ACERCA DEL PROYECTO
 
 🦄 Este repositorio contiene el aprendizaje esencial con el lenguaje de programación CSharp (C#). El propósito es tener un “roadmap” de aprendizaje sobre los conocimientos aplicados.
+
+Para poder ver los contenidos de cada lección debes cambiar la rama del repositorio.
 
 ### 📥 CLONAR PROYECTO
 
