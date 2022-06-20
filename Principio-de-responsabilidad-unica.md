@@ -96,7 +96,6 @@ public class FileSaver
             Directory.CreateDirectory(directoryPath);
         }
             File.WriteAllText(Path.Combine(directoryPath, fileName), report.ToString());
-        }
     }
 }
 ```
