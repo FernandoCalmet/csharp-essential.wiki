@@ -9,11 +9,11 @@
 
 * [Acerca del proyecto](#-acerca-del-proyecto)
 * [Lecciones](-lecciones)
-* [Conceptos Básicos](#-conceptos-b%C3%81sicos)
+* [Conceptos Básicos](#-conceptos-básicos)
 * [Conceptos Intermedios](#-conceptos-intermedios)
 * [Linq](#-linq)
 * [Principios SOLID](#-principios-solid)
-* [Patrones de Diseño](#-patrones-de-dise%C3%91o)
+* [Patrones de Diseño](#-patrones-de-diseño)
 * [Licencia](#-licencia)
 
 ## 🔥 ACERCA DEL PROYECTO
