@@ -14,7 +14,7 @@
 * [Linq](#-linq)
 * [Principios SOLID](#-principios-solid)
 * [Patrones de Diseño](#-patrones-de-dise%C3%91o)
-* [Licencia](#📄-licencia)
+* [Licencia](#-licencia)
 
 ## 🔥 ACERCA DEL PROYECTO
 
