@@ -8,7 +8,7 @@
 ## 📔 TABLA DE CONTENIDO
 
 * [Acerca del proyecto](#-acerca-del-proyecto)
-* [Lecciones](-lecciones)
+* [Lecciones](#-lecciones)
 * [Conceptos Básicos](#-conceptos-b%C3%81sicos)
 * [Conceptos Intermedios](#-conceptos-intermedios)
 * [Linq](#-linq)
