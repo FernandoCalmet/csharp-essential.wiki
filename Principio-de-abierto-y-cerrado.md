@@ -75,11 +75,11 @@ public double CalculateTotalSalaries()
     {
         if(devReport.Level == "Senior developer")
         {
-            totalSalaries += devReport.HourRate * devReport.WorkingHours * 1.2;
+            totalSalaries += devReport.HourlyRate * devReport.WorkingHours * 1.2;
         }
         else
         {
-            totalSalaries += devReport.HourRate * devReport.WorkingHours;
+            totalSalaries += devReport.HourlyRate * devReport.WorkingHours;
         }
     }
     return totalSalaries;
